@@ -1,6 +1,6 @@
 module github.com/getDragon-dev/dragon-cli
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/getDragon-dev/dragon-core v0.1.2
